@@ -1,46 +1,49 @@
 <!DOCTYPE html>
 <html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Moshdown | Official Site</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Metal+Mania&family=Nosifer&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
-</head>
-<body class="bg-black text-danger">
+    <head>
+        <title>Moshdown Band | Inicio</title>
+        <?php include 'includes/templates/head.php'; ?>
+    </head>
+    <body class="bg-black">
 
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom border-danger sticky-top">
-        <div class="container">
-            <a class="navbar-brand text-uppercase fw-bold" href="#" style="font-family: 'Nosifer', cursive;">Moshdown</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto text-uppercase">
-                    <li class="nav-item"><a class="nav-link text-danger" href="#bio">Bio</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#miembros">Miembros</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#discografia">Discografía</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#instrumentos">Instrumentos</a></li>
-                    <li class="nav-item ms-lg-4">
-                        <a class="btn btn-outline-danger" href="login.php">Backstage (Login)</a>
-                    </li>
-                </ul>
+    <?php include 'includes/templates/navbar.php'; ?>
+
+    <div id="moshCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active" style="background-image: url('assets/media/img/slide1.jpg');">
+                <div class="carousel-caption d-none d-md-block">
+                    <h1 class="glitch" data-text="MOSHDOWN">MOSHDOWN</h1>
+                    <p>El rugido de Castellón ha despertado.</p>
+                </div>
+            </div>
+            <div class="carousel-item" style="background-image: url('assets/media/img/slide2.jpg');">
+                <div class="carousel-caption">
+                    <h2>NUEVO TOUR 2026</h2>
+                    <p>Sangre, sudor y distorsión.</p>
+                </div>
             </div>
         </div>
-    </nav>
+        <button class="carousel-control-prev" type="button" data-bs-target="#moshCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#moshCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
 
-    <header class="hero-section d-flex align-items-center justify-content-center text-center">
-        <div class="overlay"></div>
-        <div class="container z-1">
-            <h1 class="display-1 fw-bold main-title">MOSHDOWN</h1>
-            <p class="fs-3 text-white italic">Pure Metal from Castellón de la Plana</p>
-            <a href="#bio" class="btn btn-danger btn-lg mt-4 px-5 shadow-lg">Entrar al Infierno</a>
+    <section class="container my-5 py-5 text-center intro-section">
+        <div class="row justify-content-center">
+            <div class="col-lg-8 border-start border-end border-danger px-4">
+                <h2 class="mb-4">Bienvenidos al Abismo</h2>
+                <p class="lead">
+                    Moshdown no es solo música, es una descarga de adrenalina pura nacida en Castellón de la Plana. Un
+                    viaje entre lo gótico y lo demoníaco con la esencia del metal más crudo de los 80.
+                </p>
+                <img src="assets/media/img/old_school.jpg" class="img-fluid rounded shadow-lg mt-4 border border-secondary" alt="Moshdown">
+            </div>
         </div>
-    </header>
+    </section>
 
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="js/main.js"></script>
-</body>
+    <?php include 'includes/templates/footer.php'; ?>
+    </body>
 </html>
